@@ -1,6 +1,6 @@
 
 # Flow
 
-## [Unity Beam](unity-beam-main)
-## [BeamCli](beamcli-main)
+## [Unity Beam](Unity-Beam-Main)
+## [BeamCli](BeamCli-Main)
 
