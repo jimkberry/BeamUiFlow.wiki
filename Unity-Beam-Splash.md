@@ -5,5 +5,6 @@ The splash screen shows:
 - current  Ethereum info (current node url, current block #)
 
 Things you can do:
-- Press [START](Unity-Beam-Connect) button
 - Press [SETTINGS](Unity-Beam-Settings) button
+- Press [START](Unity-Beam-Connect) button (? If settings are complete)
+
