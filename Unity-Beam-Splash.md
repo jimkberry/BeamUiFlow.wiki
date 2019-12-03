@@ -1,3 +1,4 @@
+_User arrives here at game startup, or by cancelling from [CONNECT](Unity-Beam-Connect) screen, or from the [PLAY](Unity-Beam-Play) screen_
 
 The splash screen shows:
 
