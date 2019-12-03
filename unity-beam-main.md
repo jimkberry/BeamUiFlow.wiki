@@ -1,4 +1,4 @@
 
 Starts with a splash screen:
 
-## [Unity Beam Splash](unity-beam-splash)
+## [Unity Beam Splash](Unity-Beam-Splash)
